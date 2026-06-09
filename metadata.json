@@ -1,0 +1,6 @@
+{
+  "name": "자기소개 포트폴리오",
+  "description": "세련된 디자인과 부드러운 애니메이션을 적용한 인터랙티브 자기소개 및 포트폴리오 페이지입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
